@@ -1,7 +1,7 @@
 {
   "ryoku": {
-    "stars": 2192,
-    "forks": 145
+    "stars": 2208,
+    "forks": 147
   },
   "contributors": {
     "count": 55,
@@ -39,7 +39,7 @@
       "language": "Go"
     },
     "Ryoku-dev/ryostore": {
-      "stars": 24,
+      "stars": 25,
       "language": "QML"
     },
     "neur0map/prowl": {
