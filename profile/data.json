@@ -1,6 +1,6 @@
 {
   "ryoku": {
-    "stars": 2242,
+    "stars": 2251,
     "forks": 154
   },
   "contributors": {
@@ -47,7 +47,7 @@
       "language": "Go"
     },
     "Ryoku-dev/ryotunes": {
-      "stars": 16,
+      "stars": 17,
       "language": "Rust"
     }
   }
