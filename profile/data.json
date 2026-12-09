@@ -1,10 +1,10 @@
 {
   "ryoku": {
-    "stars": 2287,
-    "forks": 160
+    "stars": 2310,
+    "forks": 161
   },
   "contributors": {
-    "count": 55,
+    "count": 56,
     "mine": 4335
   },
   "commits": 6233,
@@ -35,7 +35,7 @@
   },
   "work": {
     "neur0map/glazepkg": {
-      "stars": 663,
+      "stars": 662,
       "language": "Go"
     },
     "Ryoku-dev/ryostore": {
