@@ -1,13 +1,13 @@
 {
   "ryoku": {
-    "stars": 2331,
+    "stars": 2342,
     "forks": 165
   },
   "contributors": {
     "count": 55,
-    "mine": 4335
+    "mine": 4337
   },
-  "commits": 6233,
+  "commits": 6235,
   "languages": {
     "QML": 29157404,
     "Go": 10253559,
@@ -35,7 +35,7 @@
   },
   "work": {
     "neur0map/glazepkg": {
-      "stars": 663,
+      "stars": 664,
       "language": "Go"
     },
     "Ryoku-dev/ryostore": {
@@ -43,7 +43,7 @@
       "language": "QML"
     },
     "neur0map/prowl": {
-      "stars": 8,
+      "stars": 9,
       "language": "Go"
     },
     "Ryoku-dev/ryotunes": {
