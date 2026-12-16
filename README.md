@@ -2,7 +2,7 @@
 
 <a href="https://ryoku.dev"><img src="https://raw.githubusercontent.com/neur0map/neur0map/main/profile/cover.svg?v=838079943f63" width="100%" alt="neur0map, main developer of Ryoku™. For the sake of power and beauty."></a>
 
-<a href="https://github.com/Ryoku-dev/ryoku"><img src="https://raw.githubusercontent.com/neur0map/neur0map/main/profile/project.svg?v=0914f3dbec99" width="100%" alt="Ryoku: One cohesive Wayland desktop, its installers, and the system that reproduces it from a single source of truth. 2,364 stars, 55 contributors."></a>
+<a href="https://github.com/Ryoku-dev/ryoku"><img src="https://raw.githubusercontent.com/neur0map/neur0map/main/profile/project.svg?v=08bce792ce37" width="100%" alt="Ryoku: One cohesive Wayland desktop, its installers, and the system that reproduces it from a single source of truth. 2,373 stars, 55 contributors."></a>
 
 <a href="https://ryoku.dev/showroom"><img src="https://raw.githubusercontent.com/neur0map/neur0map/main/profile/desktop.svg?v=46cbeee202df" width="100%" alt="The Ryoku desktop: Red August, Blue hour, Teal."></a>
 
@@ -10,8 +10,8 @@
 
 <a href="https://github.com/neur0map?tab=repositories"><img src="https://raw.githubusercontent.com/neur0map/neur0map/main/profile/whoami.svg?v=0a471aef39fa" width="100%" alt="whoami: Most of my time goes into Ryoku. I work on the shell, the installer, the package repos and the update system, and I go through the issues and pull requests people send in. Everything further down this page is part of Ryoku or ships with it."></a>
 
-<a href="https://github.com/neur0map?tab=repositories"><img src="https://raw.githubusercontent.com/neur0map/neur0map/main/profile/work.svg?v=2decd2871875" width="100%" alt="What I maintain."></a>
-<a href="https://github.com/neur0map/glazepkg"><img src="https://raw.githubusercontent.com/neur0map/neur0map/main/profile/work-1.svg?v=f4d6bbb0eb3a" width="100%" alt="glazepkg: Every package on the machine in one list, across 46 package managers. Ryoku ships it as gpk."></a>
+<a href="https://github.com/neur0map?tab=repositories"><img src="https://raw.githubusercontent.com/neur0map/neur0map/main/profile/work.svg?v=40b5e5f41c4d" width="100%" alt="What I maintain."></a>
+<a href="https://github.com/neur0map/glazepkg"><img src="https://raw.githubusercontent.com/neur0map/neur0map/main/profile/work-1.svg?v=d7c86823344c" width="100%" alt="glazepkg: Every package on the machine in one list, across 46 package managers. Ryoku ships it as gpk."></a>
 <a href="https://github.com/Ryoku-dev/ryostore"><img src="https://raw.githubusercontent.com/neur0map/neur0map/main/profile/work-2.svg?v=e7956df1b0d2" width="100%" alt="ryostore: The Ryoku store catalogue: widgets, plugins, lock screens and bundles from the community."></a>
 <a href="https://github.com/neur0map/prowl"><img src="https://raw.githubusercontent.com/neur0map/neur0map/main/profile/work-3.svg?v=14ab413a9bb3" width="100%" alt="prowl: A local code index. Agents ask it where something lives and get the file and line back instead of reading whole files. Ships with Rashin."></a>
 <a href="https://github.com/Ryoku-dev/ryotunes"><img src="https://raw.githubusercontent.com/neur0map/neur0map/main/profile/work-4.svg?v=6d95105e20fc" width="100%" alt="ryotunes: The music player made for Ryoku. YouTube, Spotify and SoundCloud in one Quickshell app that changes colour with your wallpaper."></a>
