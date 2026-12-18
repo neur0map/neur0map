@@ -1,41 +1,39 @@
 {
   "ryoku": {
-    "stars": 2379,
-    "forks": 167
+    "stars": 2387,
+    "forks": 168
   },
   "contributors": {
-    "count": 55,
-    "mine": 4337
+    "count": 71,
+    "mine": 5537
   },
-  "commits": 6235,
+  "commits": 7719,
   "languages": {
-    "QML": 29157404,
-    "Go": 10253559,
-    "Shell": 4787407,
-    "JavaScript": 2260922,
-    "Python": 1455888,
-    "C++": 894947,
-    "Svelte": 491199,
-    "GLSL": 384144,
-    "TypeScript": 169805,
-    "Nix": 95465,
-    "Lua": 88501,
-    "CSS": 81381,
-    "C": 27307,
+    "Go": 14505952,
+    "QML": 14395538,
+    "Shell": 3513324,
+    "JavaScript": 2483710,
+    "C++": 1178312,
+    "Python": 902710,
+    "GLSL": 289565,
+    "Lua": 126854,
+    "Nix": 105809,
+    "CSS": 70266,
+    "C": 46778,
+    "CMake": 23386,
     "Rust": 13450,
-    "CMake": 9465,
-    "Go Template": 9302,
+    "TypeScript": 11165,
     "Makefile": 1922,
-    "HTML": 941,
-    "Meson": 645
+    "Dockerfile": 1792,
+    "HTML": 568
   },
   "release": {
-    "release": "v1.1.0",
-    "name": "Amaterasu"
+    "release": "v2.0.1",
+    "name": "Hyperion"
   },
   "work": {
     "neur0map/glazepkg": {
-      "stars": 665,
+      "stars": 666,
       "language": "Go"
     },
     "Ryoku-dev/ryostore": {
@@ -47,8 +45,8 @@
       "language": "Go"
     },
     "Ryoku-dev/ryotunes": {
-      "stars": 17,
-      "language": "Rust"
+      "stars": 18,
+      "language": "Go"
     }
   }
 }
