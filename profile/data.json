@@ -1,20 +1,20 @@
 {
   "ryoku": {
-    "stars": 2387,
-    "forks": 168
+    "stars": 2392,
+    "forks": 171
   },
   "contributors": {
-    "count": 71,
-    "mine": 5537
+    "count": 72,
+    "mine": 5584
   },
-  "commits": 7719,
+  "commits": 7779,
   "languages": {
-    "Go": 14505952,
-    "QML": 14395538,
-    "Shell": 3513324,
-    "JavaScript": 2483710,
-    "C++": 1178312,
-    "Python": 902710,
+    "Go": 14594718,
+    "QML": 14448785,
+    "Shell": 3601898,
+    "JavaScript": 2485027,
+    "C++": 1178313,
+    "Python": 971492,
     "GLSL": 289565,
     "Lua": 126854,
     "Nix": 105809,
@@ -28,7 +28,7 @@
     "HTML": 568
   },
   "release": {
-    "release": "v2.0.1",
+    "release": "v2.0.3",
     "name": "Hyperion"
   },
   "work": {
