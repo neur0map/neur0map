@@ -1,8 +1,8 @@
 <!-- Built by profile/build.mjs. Edit profile/profile.json, not this file. -->
 
-<a href="https://ryoku.dev"><img src="https://raw.githubusercontent.com/neur0map/neur0map/main/profile/cover.svg?v=5a225dae8c10" width="100%" alt="neur0map, main developer of Ryoku™. For the sake of power and beauty."></a>
+<a href="https://ryoku.dev"><img src="https://raw.githubusercontent.com/neur0map/neur0map/main/profile/cover.svg?v=ff5ce2a6e3e7" width="100%" alt="neur0map, main developer of Ryoku™. For the sake of power and beauty."></a>
 
-<a href="https://github.com/Ryoku-dev/ryoku"><img src="https://raw.githubusercontent.com/neur0map/neur0map/main/profile/project.svg?v=ce90a35955f8" width="100%" alt="Ryoku: One cohesive Wayland desktop, its installers, and the system that reproduces it from a single source of truth. 2,403 stars, 72 contributors."></a>
+<a href="https://github.com/Ryoku-dev/ryoku"><img src="https://raw.githubusercontent.com/neur0map/neur0map/main/profile/project.svg?v=e0b0799c92bc" width="100%" alt="Ryoku: One cohesive Wayland desktop, its installers, and the system that reproduces it from a single source of truth. 2,408 stars, 75 contributors."></a>
 
 <a href="https://ryoku.dev/showroom"><img src="https://raw.githubusercontent.com/neur0map/neur0map/main/profile/desktop.svg?v=46cbeee202df" width="100%" alt="The Ryoku desktop: Red August, Blue hour, Teal."></a>
 
@@ -10,8 +10,8 @@
 
 <a href="https://github.com/neur0map?tab=repositories"><img src="https://raw.githubusercontent.com/neur0map/neur0map/main/profile/whoami.svg?v=0a471aef39fa" width="100%" alt="whoami: Most of my time goes into Ryoku. I work on the shell, the installer, the package repos and the update system, and I go through the issues and pull requests people send in. Everything further down this page is part of Ryoku or ships with it."></a>
 
-<a href="https://github.com/neur0map?tab=repositories"><img src="https://raw.githubusercontent.com/neur0map/neur0map/main/profile/work.svg?v=77f581866639" width="100%" alt="What I maintain."></a>
-<a href="https://github.com/neur0map/glazepkg"><img src="https://raw.githubusercontent.com/neur0map/neur0map/main/profile/work-1.svg?v=052325a8f95a" width="100%" alt="glazepkg: Every package on the machine in one list, across 46 package managers. Ryoku ships it as gpk."></a>
+<a href="https://github.com/neur0map?tab=repositories"><img src="https://raw.githubusercontent.com/neur0map/neur0map/main/profile/work.svg?v=d10b581e178f" width="100%" alt="What I maintain."></a>
+<a href="https://github.com/neur0map/glazepkg"><img src="https://raw.githubusercontent.com/neur0map/neur0map/main/profile/work-1.svg?v=7f03becc32d5" width="100%" alt="glazepkg: Every package on the machine in one list, across 46 package managers. Ryoku ships it as gpk."></a>
 <a href="https://github.com/Ryoku-dev/ryostore"><img src="https://raw.githubusercontent.com/neur0map/neur0map/main/profile/work-2.svg?v=e7956df1b0d2" width="100%" alt="ryostore: The Ryoku store catalogue: widgets, plugins, lock screens and bundles from the community."></a>
 <a href="https://github.com/neur0map/prowl"><img src="https://raw.githubusercontent.com/neur0map/neur0map/main/profile/work-3.svg?v=14ab413a9bb3" width="100%" alt="prowl: A local code index. Agents ask it where something lives and get the file and line back instead of reading whole files. Ships with Rashin."></a>
 <a href="https://github.com/Ryoku-dev/ryotunes"><img src="https://raw.githubusercontent.com/neur0map/neur0map/main/profile/work-4.svg?v=41c849022420" width="100%" alt="ryotunes: The music player made for Ryoku. YouTube, Spotify and SoundCloud in one Quickshell app that changes colour with your wallpaper."></a>
