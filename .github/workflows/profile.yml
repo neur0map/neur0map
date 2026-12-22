@@ -11,6 +11,9 @@ on:
       - "profile/stats.py"
       - "profile/fonts/**"
 
+# two runs at once would race to push
+concurrency: profile
+
 permissions:
   contents: write
 
