@@ -1,39 +1,38 @@
 {
   "ryoku": {
-    "stars": 2408,
+    "stars": 2414,
     "forks": 174
   },
   "contributors": {
-    "count": 75,
-    "mine": 5619
+    "count": 76,
+    "mine": 6090
   },
-  "commits": 7845,
+  "commits": 8326,
   "languages": {
-    "Go": 14741110,
-    "QML": 14481827,
-    "Shell": 3627990,
-    "JavaScript": 2493714,
+    "Go": 15188687,
+    "QML": 14845278,
+    "Shell": 3670165,
+    "JavaScript": 2642839,
+    "TypeScript": 1290102,
     "C++": 1178313,
-    "Python": 976676,
-    "GLSL": 294187,
-    "Lua": 127184,
+    "Python": 813517,
+    "GLSL": 350157,
+    "CSS": 142982,
+    "Lua": 129736,
     "Nix": 106196,
     "C": 87245,
-    "CSS": 70266,
     "CMake": 23386,
     "Rust": 13931,
-    "TypeScript": 11165,
     "Makefile": 1922,
-    "Dockerfile": 1792,
-    "HTML": 568
+    "HTML": 1220
   },
   "release": {
-    "release": "v2.0.6",
+    "release": "v2.0.7",
     "name": "Hyperion"
   },
   "work": {
     "neur0map/glazepkg": {
-      "stars": 667,
+      "stars": 668,
       "language": "Go"
     },
     "Ryoku-dev/ryostore": {
@@ -45,7 +44,7 @@
       "language": "Go"
     },
     "Ryoku-dev/ryotunes": {
-      "stars": 18,
+      "stars": 20,
       "language": "Go"
     }
   }
